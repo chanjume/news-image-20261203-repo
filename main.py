@@ -18,6 +18,8 @@ bill, Gukesh's Game 7 draw, Victoria's election, Tasmania's bushfire,
 the California storm, the Mauritania boat tragedy, Gaia's star map,
 Shenzhou-23's return, and more across 11 regions and 15 fields.
 Run: python3 main.py  (writes /output/entry.png, deterministic bytes)
+v1: submitted early on 3 December; iterate with fresher stories
+before the 5 December deadline if the day's news develops further.
 """
 import math
 import os
